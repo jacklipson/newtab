@@ -181,6 +181,10 @@ main {
 
 .playlist-link img {
   object-fit: cover;
+  transform: scale(1.05);
+}
+
+.playlist-link img.is-generated-artwork {
   transform: scale(1.50);
 }
 
