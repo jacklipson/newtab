@@ -4,11 +4,24 @@
   "version": "1.0.0",
   "description": "Show a single image on a white background whenever you open a new tab.",
   "icons": {
-  "16": "assets/image.jpeg",
-  "48": "assets/image.jpeg",
-  "128": "assets/image.jpeg"
+    "16": "assets/favicon.png",
+    "48": "assets/favicon.png",
+    "128": "assets/favicon.png"
   },
   "chrome_url_overrides": {
     "newtab": "newtab.html"
-  }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://music.apple.com/*",
+    "https://api.open-meteo.com/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src 'self' https://music.apple.com https://api.open-meteo.com; img-src 'self' https://www.google.com https://*.gstatic.com https://*.mzstatic.com https://jacklipson.github.io;"
+  },
+  "permissions": [
+    "nativeMessaging"
+  ]
 }
