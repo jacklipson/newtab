@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "jack's homepage",
+  "version": "1.0.0",
+  "description": "Show a single image on a white background whenever you open a new tab.",
+  "icons": {
+  "16": "assets/image.jpeg",
+  "48": "assets/image.jpeg",
+  "128": "assets/image.jpeg"
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  }
+}
