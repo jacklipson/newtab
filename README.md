@@ -1,2 +1,2 @@
-# personalized-google-homepage
+# NewTab
 does what it says on the tin
